@@ -20,7 +20,8 @@ BREAKUP (day 9): Closing the loop. 1=send it, 2=right person, 3=next quarter.
 
 
 def main() -> None:
-    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)  # review revision round 1
+    # Review revision round 1 applied; gate is 1-1000 characters.
+    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     assert ENTRY.strip(), "entry must not be blank"
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
